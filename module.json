@@ -23,7 +23,7 @@
       "path": "lang/en.json"
     }
   ],
-  "url": "https://github.com/YOUR-USERNAME/door-memory",
-  "manifest": "https://github.com/YOUR-USERNAME/door-memory/releases/latest/download/module.json",
-  "download": "https://github.com/YOUR-USERNAME/door-memory/releases/download/v1.0.0/door-memory.zip"
+  "url": "https://github.com/fabianlaforet/foundry-door-memory",
+  "manifest": "https://github.com/fabianlaforet/foundry-door-memory/releases/latest/download/module.json",
+  "download": "https://github.com/fabianlaforet/foundry-door-memory/releases/download/v1.0.0/door-memory.zip"
 }
