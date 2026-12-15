@@ -1,0 +1,8 @@
+{
+  "DOORMEMORY.Enabled.Name": "Show remembered doors",
+  "DOORMEMORY.Enabled.Hint": "Show non-interactive, gray markers for doors previously seen but currently outside vision.",
+  "DOORMEMORY.Opacity.Name": "Remembered door opacity",
+  "DOORMEMORY.Opacity.Hint": "Adjust the opacity of remembered door markers.",
+  "DOORMEMORY.Import.Name": "Import from explored fog (optional)",
+  "DOORMEMORY.Import.Hint": "On the next scene visit, once per level, infer normal door locations from door centers already in explored fog. May mark some doors that have never been directly seen. Their state remains unknown until seen. Off by default."
+}
