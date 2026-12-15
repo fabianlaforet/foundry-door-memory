@@ -25,14 +25,18 @@ Door memory is stored separately for each user account, scene, and V14 level. It
 
 ### Install from GitHub
 
-Once the module has been published as a GitHub release containing its manifest and ZIP archive:
-
 1. Open Foundry's Setup screen.
 2. Select **Add-on Modules > Install Module**.
-3. Paste the release's manifest URL into **Manifest URL** and click **Install**.
-4. Launch your world and enable **Door Memory** under **Manage Modules**.
+3. Paste this manifest URL into **Manifest URL**:
 
-For a release to be installable, its manifest must have public `manifest` and `download` URLs. The release must contain both the standalone manifest and the module ZIP. Replace `YOUR-USERNAME` in the manifest URLs with your GitHub account or organization name (and adjust the repository slug if necessary), both in the standalone file and in the copy inside the ZIP, before publishing. Use release tag `v1.0.0` and name the uploaded assets `module.json` and `door-memory.zip`. Foundry does not need the module to be listed in its official package directory.
+```text
+https://github.com/fabianlaforet/foundry-door-memory/releases/latest/download/module.json
+```
+
+4. Click **Install**.
+5. Launch your world and enable **Door Memory** under **Manage Modules**.
+
+For information about available versions, see [GitHub Releases](https://github.com/fabianlaforet/foundry-door-memory/releases). The manifest URL becomes available once the release has been published.
 
 ### Install manually
 
